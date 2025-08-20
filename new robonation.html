@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Robonation Smart Robotics Projects</title>
+  <meta name="description" content="Robonation Smart Projects: buy ready‑made robotics kits, custom builds, and student projects. Fast delivery, clear documentation, and after‑sale support." />
+  <meta name="theme-color" content="#f97316">
+  <link rel="icon" href="favicon.ico" />
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .card { transition: transform .2s ease, box-shadow .2s ease; }
+    .card:hover { transform: translateY(-4px); box-shadow: 0 10px 25px rgb(32, 0, 92); }
+    #backToTop { position: fixed; right: 1rem; bottom: 1rem; display: none; }
+    body { 
+      background: linear-gradient(135deg, #f97316 0%, #fde047 50%, #111827 100%);
+      background-attachment: fixed;
+    }
+  </style>
+</head>
+<body class="antialiased text-slate-800">
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-black/80 backdrop-blur border-b border-yellow-400">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="#home" class="flex items-center gap-2 font-semibold text-xl">
+          <span class="tracking-tight text-orange-500">Robonation</span>
+        </a>
+        <nav class="hidden md:flex items-center gap-6 text-sm text-yellow-300">
+  <a href="#projects" class="hover:text-orange-400">Projects</a>
+ <a href="contact" class="hover:text-orange-400">contact</a>
+  <a href="#home" class="hover:text-orange-400">Home</a>
+</nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="relative overflow-hidden">
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-black-300">Robonation Smart Projects</h1>
+          <p class="mt-4 text-orange-100 text-lg">Ready‑made robotics kits and custom builds for students, hobbyists, and makers. Clear documentation, demo videos, and after‑sale support.</p>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a href="contact." target="_blank" class="rounded-xl bg-orange-500 text-black px-5 py-3 hover:bg-yellow-400">Get a Custom Project</a>
+          </div>
+        </div>
+        <div class="relative">
+          <div class="aspect-[3/2] rounded-3xl bg-white shadow-sm border border-slate-900 overflow-hidden">
+            <img src="c:\Users\HP\Downloads\6001be4a-43b4-4fb2-83e1-361a5ec6a061.jpeg" alt="Robonation Robotics Projects" class="w-full h-full object-cover" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl sm:text-3xl font-bold mb-8 text-black-300">Popular Robotics Projects</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Bluetooth Controlled Robot -->
+        <article class="card rounded-2xl bg-gray-900 text-yellow-200 border border-orange-500 overflow-hidden">
+          <img src="c:\Users\HP\Downloads\maxresdefault (1).jpg" alt="Bluetooth Controlled Robot" class="w-full h-48 object-cover" />
+          <div class="p-5">
+            <h3 class="font-semibold text-lg">Bluetooth Controlled Robot</h3>
+            <p class="mt-2">Control your robot using a smartphone Bluetooth connection.</p>
+            <p class="mt-2 font-semibold">Price: PKR 10000</p>
+            <a href="contact.html" target="_blank" class="mt-3 inline-block bg-orange-500 text-black px-4 py-2 rounded-xl hover:bg-yellow-400">Buy Now</a>
+          </div>
+        </article>
+
+        <!-- Fire Fighting Robot -->
+        <article class="card rounded-2xl bg-gray-900 text-yellow-200 border border-orange-500 overflow-hidden">
+          <img src="c:\Users\HP\Documents\Arduino\download.jpeg" alt="Fire Fighting Robot" class="w-full h-48 object-cover" />
+          <div class="p-5">
+            <h3 class="font-semibold text-lg">Fire Fighting Robot</h3>
+            <p class="mt-2">An autonomous robot that detects and extinguishes fire using sensors.</p>
+            <p class="mt-2 font-semibold">Price: PKR 12000</p>
+            <a href="contact.html" target="_blank" class="mt-3 inline-block bg-orange-500 text-black px-4 py-2 rounded-xl hover:bg-yellow-400">Buy Now</a>
+          </div>
+        </article>
+
+        <!-- Voice Controlled Robot -->
+        <article class="card rounded-2xl bg-gray-900 text-yellow-200 border border-orange-500 overflow-hidden">
+          <img src="c:\Users\HP\Downloads\download.jpeg" alt="Voice Controlled Robot" class="w-full h-48 object-cover" />
+          <div class="p-5">
+            <h3 class="font-semibold text-lg">Voice Controlled Robot</h3>
+            <p class="mt-2">Operate your robot with simple voice commands.</p>
+            <p class="mt-2 font-semibold">Price: PKR 10000</p>
+            <a href="contact.html" target="_blank" class="mt-3 inline-block bg-orange-500 text-black px-4 py-2 rounded-xl hover:bg-yellow-400">Buy Now</a>
+          </div>
+        </article>
+
+        <!-- Solar Powered Car -->
+        <article class="card rounded-2xl bg-gray-900 text-yellow-200 border border-orange-500 overflow-hidden">
+          <img src="c:\Users\HP\Documents\Arduino\download (1).jpeg" alt="Solar Powered Car" class="w-full h-48 object-cover" />
+          <div class="p-5">
+            <h3 class="font-semibold text-lg">Solar Powered Car</h3>
+            <p class="mt-2">Eco-friendly car powered by solar panels and batteries.</p>
+            <p class="mt-2 font-semibold">Price: PKR 10000</p>
+            <a href="contact.html" target="_blank" class="mt-3 inline-block bg-orange-500 text-black px-4 py-2 rounded-xl hover:bg-yellow-400">Buy Now</a>
+          </div>
+        </article>
+
+        <!-- Drone Quadcopter -->
+        <article class="card rounded-2xl bg-gray-900 text-yellow-200 border border-orange-500 overflow-hidden">
+          <img src="c:\Users\HP\Documents\Arduino\download (2).jpeg" alt="Drone Quadcopter" class="w-full h-48 object-cover" />
+          <div class="p-5">
+            <h3 class="font-semibold text-lg">Drone Quadcopter</h3>
+            <p class="mt-2">A stable quadcopter drone for aerial photography and experiments.</p>
+            <p class="mt-2 font-semibold">Price: PKR 25000</p>
+            <a href="contact.html" target="_blank" class="mt-3 inline-block bg-orange-500 text-black px-4 py-2 rounded-xl hover:bg-yellow-400">Buy Now</a>
+          </div>
+        </article>
+
+        <!-- Clap Switch -->
+        <article class="card rounded-2xl bg-gray-900 text-yellow-200 border border-orange-500 overflow-hidden">
+          <img src="c:\Users\HP\Downloads\images.jpeg" alt="Clap Switch" class="w-full h-48 object-cover" />
+          <div class="p-5">
+            <h3 class="font-semibold text-lg">Clap Switch</h3>
+            <p class="mt-2">Turn appliances on/off with a simple clap sound.</p>
+            <p class="mt-2 font-semibold">Price: PKR 7000</p>
+            <a href="contact.html" target="_blank" class="mt-3 inline-block bg-orange-500 text-black px-4 py-2 rounded-xl hover:bg-yellow-400">Buy Now</a>
+          </div>
+        </article>
+
+        <!-- Smart Dustbin -->
+        <article class="card rounded-2xl bg-gray-900 text-yellow-200 border border-orange-500 overflow-hidden">
+          <img src="c:\Users\HP\Downloads\download (1).jpeg" alt="Smart Dustbin" class="w-full h-48 object-cover" />
+          <div class="p-5">
+            <h3 class="font-semibold text-lg">Smart Dustbin</h3>
+            <p class="mt-2">An automatic dustbin that opens with motion detection.</p>
+            <p class="mt-2 font-semibold">Price: PKR 7000</p>
+            <a href="contact.html" target="_blank" class="mt-3 inline-block bg-orange-500 text-black px-4 py-2 rounded-xl hover:bg-yellow-400">Buy Now</a>
+          </div>
+        </article>
+      </div>
+  </section>
+  
+  <!-- Back to Top Button -->
+    <footer class="py-6 bg-black text-center text-yellow-300">
+    <p>Made by Ali Hasan © 2025 Robonation</p>
+  <button id="backToTop" class="bg-orange-500 text-black px-4 py-2 rounded-full shadow hover:bg-yellow-400">↑</button>
+
+  <script>
+    const btn = document.getElementById('backToTop');
+    window.onscroll = () => {
+      if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+        btn.style.display = 'block';
+      } else {
+        btn.style.display = 'none';
+      }
+    };
+    btn.onclick = () => window.scrollTo({ top: 0, behavior: 'smooth' });
+  </script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Robonation</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gradient-to-br from-gray-900 via-orange-500 to-yellow-400 min-h-screen flex items-center justify-center">
+    <h1 class="text-2xl font-bold mb-4 text-orange-500">Contact Us</h1>
+    <p class="mb-2">Instagram: <a href="https://instagram.com/robonation__" target="_blank" class="text-orange-500">@robonation__</a></p>
+    <p class="mb-2">WhatsApp: <a href="https://wa.me/923302542777" target="_blank" class="text-orange-500">03302542777</a></p>
+    <p class="mb-2">Email: <a href="mailto:robonation278@gmail.com" class="text-orange-500">robonation278@gmail.com</a></p>
+
+
+
+</body>
+</html>
